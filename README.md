@@ -10,4 +10,6 @@ Group trips across Algeria. / Voyages organisés en groupe partout en Algérie. 
 
 **العربية.** على هاتف أندرويد، افتح الرابط أعلاه ثم افتح الملف. إذا طلب أندرويد ذلك، اسمح للمتصفح بتثبيت التطبيقات. للتحديث، ثبّت النسخة الجديدة فوق القديمة.
 
+**If you have version 1.0.0**, uninstall it once before you install the new one. / **Si vous avez la version 1.0.0**, désinstallez-la une fois avant d'installer la nouvelle. / **إذا كانت لديك النسخة 1.0.0**، احذفها مرة واحدة قبل تثبيت الجديدة.
+
 This is a demo version. / Ceci est une version de démonstration. / هذه نسخة تجريبية.
